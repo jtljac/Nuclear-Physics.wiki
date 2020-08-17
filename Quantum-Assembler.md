@@ -1,4 +1,3 @@
-# Quantum Assembler
 The Quantum Assembler can be used to duplicate any stackable item in the game
 ## Use
 ![The Quantum assembler GUI](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Quantum%20Assembler/Quantum%20Assembler.png?raw=true)
