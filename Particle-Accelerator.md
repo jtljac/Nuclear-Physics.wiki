@@ -1,5 +1,4 @@
-# Particle Accelerator
-In Dat Nuclear Physics, Particle accelerators are use to accelerate matter around a ring of electromagnets to create antimatter, and if something goes wrong, dark matter.
+Particle accelerators are use to accelerate matter around a ring of electromagnets to create antimatter, and if something goes wrong, dark matter.
 
 # Design
 ## Ring Dimensions
