@@ -4,19 +4,20 @@ In Dat Nuclear Physics, Particle accelerators are use to accelerate matter aroun
 # Design
 ## Ring Dimensions
 In order to be able to generate antimatter, a typical square accelerator ring would have an inner diameter of about 50 blocks or more, an accelerator does not need to conform to this however, it can be any shape, but turning corners slows down the particle, so the more time it can spend in straight sections the better.
-
+![The ring dimensions](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Particle%20Accelerator/Dimensions.png?raw=true)
 ## Ring shape
 For a particle to be able to travel inside the accelerator ring, it must be surrounded on all sides with electromagnets or electromagnetic glass, you do not however need to fill in the corners.
-
+![A cross section of the accelerator ring](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Particle%20Accelerator/Cross%20section.png?raw=true)
 It does not matter what combination of electromagnets and electromagnetic glass you use.
-
+![A cross section of the accelerator ring, where electromagnets are scattered in a random pattern](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Particle%20Accelerator/Cross%20section%20Random.png?raw=true)
 ## Particle Accelerator Block Placement
 The particle accelerator block fires its particle out the back, so you must place it at a corner so it fires the particle down the centre of the tube of electromagnets. The particle accelerator block is also directional, so make sure you place it facing the right direction
-
+![How to place the particle accelerator block](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Particle%20Accelerator/Block%20Placement.png?raw=true)
 You may also have multiple particle accelerator blocks on the same accelerator ring
-
+![How to place multiple particle accelerator blocks](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Particle%20Accelerator/Multiblock%20Placement.png?raw=true)
 # Use
 ## GUI
+![The particle accelerator GUI](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Particle%20Accelerator/GUI.png)
 Slot 1 is the matter being accelerated, this can be any block in the game.
 
 Slot 2 is the input for empty cells, used for extracting antimatter and dark matter.
