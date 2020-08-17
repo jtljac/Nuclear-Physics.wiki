@@ -10,7 +10,7 @@ For a particle to be able to travel inside the accelerator ring, it must be surr
 It does not matter what combination of electromagnets and electromagnetic glass you use.
 ![A cross section of the accelerator ring, where electromagnets are scattered in a random pattern](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Particle%20Accelerator/Cross%20section%20Random.png?raw=true)
 ## Particle Accelerator Block Placement
-The particle accelerator block fires its particle out the back, so you must place it at a corner so it fires the particle down the centre of the tube of electromagnets. The particle accelerator block is also directional, so make sure you place it facing the right direction
+The particle accelerator block fires its particle out the back, so you must place it at a corner so it fires the particle down the centre of the tube of electromagnets. The particle accelerator block is also directional, so make sure you place it facing the right direction.
 ![How to place the particle accelerator block](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Particle%20Accelerator/Block%20Placement.png?raw=true)
 You may also have multiple particle accelerator blocks on the same accelerator ring
 ![How to place multiple particle accelerator blocks](https://github.com/jtljac/Nuclear-Physics/blob/1.12.2/Wiki%20Images/Particle%20Accelerator/Multiblock%20Placement.png?raw=true)
@@ -23,9 +23,9 @@ Slot 2 is the input for empty cells, used for extracting antimatter and dark mat
 
 Slot 3 is an input slot for any item that can provide energy, like an energy tablet from mekanism.
 
-Slot 4 is the output for dark matter cells
+Slot 4 is the output for dark matter cells.
 
-Slot 5 is the output for antimatter cells
+Slot 5 is the output for antimatter cells.
 
 ## Production
 ### Antimatter
